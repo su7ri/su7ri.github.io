@@ -1,0 +1,37 @@
+{
+  "name": "Psy With Maryam",
+  "short_name": "Psy With Maryam",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FAF4EC",
+  "theme_color": "#2E7D6F",
+  "description": "Therapist-guided CBT programme (Persian)",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "lang": "fa",
+  "dir": "rtl"
+}
